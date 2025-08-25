@@ -1,0 +1,11 @@
+.footer-container {
+  border-radius: 13px;
+  padding: 20px;
+  background-color: blueviolet;
+  
+}
+
+.txt-container p {
+  text-align: center;
+  color: black;
+}

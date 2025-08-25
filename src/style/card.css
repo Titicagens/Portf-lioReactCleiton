@@ -1,0 +1,25 @@
+.card-container{
+    margin-bottom: 25px;
+    padding: 100px;
+    margin-top: 10px;
+    align-items: center;
+    display: flex;
+    border-radius: 12px;
+    box-shadow: 0px 3px 7px 4px blueviolet;
+    justify-content: center;
+}
+
+.card-container p{
+    text-align: center;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+
+}
+
+.img-box img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
